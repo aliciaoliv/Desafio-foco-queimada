@@ -9,8 +9,8 @@
     rel="stylesheet"
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-    crossorigin="" 
-    />
+    crossorigin=""
+  />
 
   <style>
     * {
@@ -19,44 +19,53 @@
       padding: 0;
     }
 
+    html, body {
+      height: 100%;
+    }
+
     body {
+      display: flex;
+      flex-direction: column;
+      height: 100dvh;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       color: #2b211b;
       background-color: #f6f1ec;
+      overflow: hidden;
     }
 
     header {
       background-color: #3a2a20;
       color: #f6f1ec;
-      padding: 12px 20px;
+      padding: 10px 18px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 4px 12px;
+      flex-shrink: 0;
     }
 
     header h1 {
-      font-size: 1.1rem;
+      font-size: clamp(0.95rem, 2.2vw, 1.1rem);
       font-weight: 600;
     }
 
     header span {
-      font-size: 0.85rem;
+      font-size: clamp(0.75rem, 1.8vw, 0.85rem);
       color: #efe6d8;
     }
 
-    /* 3. Div do mapa com altura definida */
     #map {
+      flex: 1;
       width: 100%;
-      height: calc(100vh - 52px);
+      min-height: 0;
     }
 
-    /* Estilo do Popup (Card) */
     .popup-card {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       line-height: 1.45;
-      min-width: 240px;
+      min-width: 220px;
+      max-width: 280px;
     }
 
     .popup-header {
@@ -66,7 +75,7 @@
     }
 
     .popup-municipio {
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: #2b211b;
     }
@@ -76,7 +85,7 @@
       margin-top: 4px;
       padding: 2px 8px;
       border-radius: 4px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: #ffffff;
     }
@@ -93,36 +102,53 @@
       margin-bottom: 5px;
     }
 
-    /* 6. Legenda fixa */
     .legend {
       background: rgba(255, 255, 255, 0.95);
-      padding: 12px 14px;
+      padding: 10px 12px;
       border-radius: 8px;
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
-      font-size: 0.8rem;
-      line-height: 1.4;
-      max-width: 310px;
+      font-size: 0.78rem;
+      line-height: 1.38;
+      width: min(310px, calc(100vw - 24px));
       color: #2b211b;
     }
 
-    .legend h4 {
-      margin-bottom: 6px;
-      font-size: 0.88rem;
-      color: #3a2a20;
+    .legend-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       border-bottom: 1px solid #e0d6cc;
       padding-bottom: 4px;
+      margin-bottom: 6px;
+    }
+
+    .legend-header h4 {
+      font-size: 0.85rem;
+      color: #3a2a20;
+    }
+
+    .legend-toggle {
+      display: none;
+      background: #efe6d8;
+      border: 1px solid #d6ccc2;
+      color: #3a2a20;
+      border-radius: 4px;
+      padding: 2px 7px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
     }
 
     .legend-item {
       display: flex;
       align-items: flex-start;
       gap: 8px;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .legend-color {
-      width: 14px;
-      height: 14px;
+      width: 13px;
+      height: 13px;
       border-radius: 50%;
       flex-shrink: 0;
       margin-top: 2px;
@@ -130,11 +156,38 @@
     }
 
     .legend-size {
-      margin-top: 8px;
+      margin-top: 6px;
       padding-top: 6px;
       border-top: 1px dashed #d6ccc2;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       color: #4a3f38;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 8px 12px;
+      }
+
+      .legend {
+        padding: 8px 10px;
+        font-size: 0.74rem;
+        max-height: 42vh;
+        overflow-y: auto;
+      }
+
+      .legend-toggle {
+        display: inline-block;
+      }
+
+      .legend.minimizada .legend-body {
+        display: none;
+      }
+
+      .legend.minimizada .legend-header {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
     }
   </style>
 </head>
@@ -147,7 +200,6 @@
 
   <div id="map"></div>
 
-  <!-- 1. Leaflet JS (CDN oficial v1.9.4) -->
   <script
     src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
@@ -155,26 +207,23 @@
   ></script>
 
   <script>
-    // Inicializa o mapa centrado em SP
     const map = L.map("map").setView([-22.25, -48.6], 7);
 
-    // 2. Mapa de fundo OpenStreetMap com atribuição obrigatória
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> | Dados: INPE'
     }).addTo(map);
 
-    // Cores por criticidade
     function obterCor(criticidade) {
       switch (criticidade) {
         case "Alta":
-          return "#d92b2b"; // Vermelho
+          return "#d92b2b";
         case "Moderada":
-          return "#f27d16"; // Laranja
+          return "#f27d16";
         case "Baixa":
-          return "#eab308"; // Amarelo
+          return "#eab308";
         default:
-          return "#7a7a7a"; // Cinza ("Sem medição de FRP")
+          return "#7a7a7a";
       }
     }
 
@@ -195,7 +244,6 @@
       return valor === "Sem medição" ? "Sem medição" : `${valor} ${sufixo}`;
     }
 
-    // 4. Carregar o GeoJSON (caminho relativo para funcionar no GitHub Pages)
     fetch("./dados/eventos_sp_202611.geojson")
       .then((response) => {
         if (!response.ok) {
@@ -220,12 +268,11 @@
           },
           onEachFeature: function (feature, layer) {
             const p = feature.properties;
-            const corBadge = obterCor(p.criticidade);
+            const corBadge = p.criticidade === "Baixa" ? "#b8860b" : obterCor(p.criticidade);
             const textoFocos = p.num_focos === 1
               ? "1 foco detectado (ocorrência isolada)"
               : `${p.num_focos} focos agrupados (raio de 2 km / 48h)`;
 
-            // 5. Card (Popup)
             const htmlPopup = `
               <div class="popup-card">
                 <div class="popup-header">
@@ -253,11 +300,10 @@
               </div>
             `;
 
-            layer.bindPopup(htmlPopup);
+            layer.bindPopup(htmlPopup, { maxWidth: 290 });
           }
         }).addTo(map);
 
-        // 7. Ajustar enquadramento aos eventos de SP
         if (camadaEventos.getBounds().isValid()) {
           map.fitBounds(camadaEventos.getBounds(), { padding: [25, 25] });
         }
@@ -271,33 +317,48 @@
 
     legenda.onAdd = function () {
       const div = L.DomUtil.create("div", "legend");
+      L.DomEvent.disableClickPropagation(div);
+      L.DomEvent.disableScrollPropagation(div);
+
       div.innerHTML = `
-        <h4>Criticidade do Evento de Fogo</h4>
-
-        <div class="legend-item">
-          <span class="legend-color" style="background: #d92b2b;"></span>
-          <div><strong>Alta:</strong> Pontuação &ge; 4 (de 6) ou FRP máximo &ge; 66,6 MW (extremo).</div>
+        <div class="legend-header">
+          <h4>Criticidade do Evento de Fogo</h4>
+          <button type="button" class="legend-toggle" id="btn-legenda">Ocultar</button>
         </div>
 
-        <div class="legend-item">
-          <span class="legend-color" style="background: #f27d16;"></span>
-          <div><strong>Moderada:</strong> Pontuação 2 ou 3 (FRP &ge; 11,45 MW, risco &ge; 0,12 ou &ge; 2 dias sem chuva).</div>
-        </div>
+        <div class="legend-body">
+          <div class="legend-item">
+            <span class="legend-color" style="background: #d92b2b;"></span>
+            <div><strong>Alta:</strong> Pontuação &ge; 4 (de 6) ou FRP máximo &ge; 66,6 MW (extremo).</div>
+          </div>
 
-        <div class="legend-item">
-          <span class="legend-color" style="background: #eab308;"></span>
-          <div><strong>Baixa:</strong> Pontuação 0 ou 1 (FRP &lt; 11,45 MW, risco &lt; 0,12 e até 1 dia sem chuva).</div>
-        </div>
+          <div class="legend-item">
+            <span class="legend-color" style="background: #f27d16;"></span>
+            <div><strong>Moderada:</strong> Pontuação 2 ou 3 (FRP &ge; 11,45 MW, risco &ge; 0,12 ou &ge; 2 dias sem chuva).</div>
+          </div>
 
-        <div class="legend-item">
-          <span class="legend-color" style="background: #7a7a7a;"></span>
-          <div><strong>Sem medição de FRP:</strong> Satélite não registrou potência radiativa do foco.</div>
-        </div>
+          <div class="legend-item">
+            <span class="legend-color" style="background: #eab308;"></span>
+            <div><strong>Baixa:</strong> Pontuação 0 ou 1 (FRP &lt; 11,45 MW, risco &lt; 0,12 e até 1 dia sem chuva).</div>
+          </div>
 
-        <div class="legend-size">
-          <strong>Tamanho do círculo:</strong> proporcional ao FRP máximo do evento (escala de 6 a 22 px, entre 0,6 MW e 134,9 MW).
+          <div class="legend-item">
+            <span class="legend-color" style="background: #7a7a7a;"></span>
+            <div><strong>Sem medição de FRP:</strong> Satélite não registrou potência radiativa do foco.</div>
+          </div>
+
+          <div class="legend-size">
+            <strong>Tamanho do círculo:</strong> proporcional ao FRP máximo do evento (escala de 6 a 22 px, entre 0,6 MW e 134,9 MW).
+          </div>
         </div>
       `;
+
+      const btn = div.querySelector("#btn-legenda");
+      btn.addEventListener("click", () => {
+        div.classList.toggle("minimizada");
+        btn.textContent = div.classList.contains("minimizada") ? "Ver legenda" : "Ocultar";
+      });
+
       return div;
     };
 
