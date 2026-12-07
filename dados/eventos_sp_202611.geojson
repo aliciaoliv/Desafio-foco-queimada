@@ -1,0 +1,4720 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.374843,
+          -20.901264
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_055",
+        "municipio": "VIRADOURO",
+        "inicio": "10/11/2026 01:29",
+        "fim": "11/11/2026 14:38",
+        "num_focos": 22,
+        "frp_max_num": 134.9,
+        "frp_max": "134,9",
+        "frp_medio": "28,9",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,11",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.473792,
+          -21.756991
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_136",
+        "municipio": "NOVA EUROPA",
+        "inicio": "16/11/2026 20:39",
+        "fim": "17/11/2026 04:07",
+        "num_focos": 17,
+        "frp_max_num": 29.1,
+        "frp_max": "29,1",
+        "frp_medio": "10,6",
+        "dias_sem_chuva": "0,1",
+        "risco_fogo": "0,07",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.602886,
+          -20.242827
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_064",
+        "municipio": "URÂNIA",
+        "inicio": "10/11/2026 20:20",
+        "fim": "11/11/2026 02:08",
+        "num_focos": 16,
+        "frp_max_num": 97.9,
+        "frp_max": "97,9",
+        "frp_medio": "61,6",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,64",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.71966,
+          -20.903856
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_175",
+        "municipio": "MONTE AZUL PAULISTA",
+        "inicio": "19/11/2026 21:38",
+        "fim": "21/11/2026 01:23",
+        "num_focos": 15,
+        "frp_max_num": 69.4,
+        "frp_max": "69,4",
+        "frp_medio": "23,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,65",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.685731,
+          -22.968153
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_052",
+        "municipio": "ITATINGA",
+        "inicio": "09/11/2026 21:02",
+        "fim": "11/11/2026 01:12",
+        "num_focos": 15,
+        "frp_max_num": 10.2,
+        "frp_max": "10,2",
+        "frp_medio": "6,8",
+        "dias_sem_chuva": "2,3",
+        "risco_fogo": "0,04",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.695264,
+          -22.962168
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_133",
+        "municipio": "ITATINGA",
+        "inicio": "16/11/2026 20:39",
+        "fim": "19/11/2026 01:21",
+        "num_focos": 14,
+        "frp_max_num": 86.3,
+        "frp_max": "86,3",
+        "frp_medio": "21,6",
+        "dias_sem_chuva": "1,5",
+        "risco_fogo": "0,02",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.803525,
+          -20.231535
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_053",
+        "municipio": "SANTANA DA PONTE PENSA",
+        "inicio": "09/11/2026 21:02",
+        "fim": "10/11/2026 02:29",
+        "num_focos": 13,
+        "frp_max_num": 41.3,
+        "frp_max": "41,3",
+        "frp_medio": "7,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,79",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.144977,
+          -20.739934
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_102",
+        "municipio": "GUAPIAÇU",
+        "inicio": "13/11/2026 20:22",
+        "fim": "14/11/2026 03:52",
+        "num_focos": 12,
+        "frp_max_num": 49.8,
+        "frp_max": "49,8",
+        "frp_medio": "10,1",
+        "dias_sem_chuva": "1,8",
+        "risco_fogo": "0,24",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.561048,
+          -21.202636
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_092",
+        "municipio": "MENDONÇA",
+        "inicio": "12/11/2026 21:20",
+        "fim": "14/11/2026 01:55",
+        "num_focos": 12,
+        "frp_max_num": 12.0,
+        "frp_max": "12,0",
+        "frp_medio": "4,3",
+        "dias_sem_chuva": "0,3",
+        "risco_fogo": "0,63",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.102751,
+          -23.574249
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_010",
+        "municipio": "MOGI DAS CRUZES",
+        "inicio": "03/11/2026 12:50",
+        "fim": "03/11/2026 14:30",
+        "num_focos": 11,
+        "frp_max_num": 39.9,
+        "frp_max": "39,9",
+        "frp_medio": "18,5",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,02",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.029182,
+          -21.636008
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_180",
+        "municipio": "RINCÃO",
+        "inicio": "20/11/2026 13:30",
+        "fim": "20/11/2026 14:11",
+        "num_focos": 10,
+        "frp_max_num": 31.8,
+        "frp_max": "31,8",
+        "frp_medio": "21,5",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,41",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.94092,
+          -21.836156
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_065",
+        "municipio": "VARGEM GRANDE DO SUL",
+        "inicio": "10/11/2026 21:24",
+        "fim": "11/11/2026 21:03",
+        "num_focos": 9,
+        "frp_max_num": 5.6,
+        "frp_max": "5,6",
+        "frp_medio": "2,5",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,44",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.689276,
+          -21.555306
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_066",
+        "municipio": "ITÁPOLIS",
+        "inicio": "10/11/2026 21:24",
+        "fim": "11/11/2026 02:10",
+        "num_focos": 8,
+        "frp_max_num": 42.3,
+        "frp_max": "42,3",
+        "frp_medio": "14,7",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,17",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.975821,
+          -21.636639
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_038",
+        "municipio": "BORBOREMA",
+        "inicio": "06/11/2026 21:07",
+        "fim": "07/11/2026 01:44",
+        "num_focos": 8,
+        "frp_max_num": 5.4,
+        "frp_max": "5,4",
+        "frp_medio": "3,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.390492,
+          -20.204285
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_188",
+        "municipio": "PEDREGULHO",
+        "inicio": "20/11/2026 21:17",
+        "fim": "21/11/2026 13:54",
+        "num_focos": 8,
+        "frp_max_num": 4.1,
+        "frp_max": "4,1",
+        "frp_medio": "4,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.956054,
+          -22.643509
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_067",
+        "municipio": "SÃO PEDRO",
+        "inicio": "10/11/2026 21:24",
+        "fim": "11/11/2026 01:12",
+        "num_focos": 8,
+        "frp_max_num": 0.7,
+        "frp_max": "0,7",
+        "frp_medio": "0,7",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,11",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.656247,
+          -20.156663
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_161",
+        "municipio": "URÂNIA",
+        "inicio": "18/11/2026 21:00",
+        "fim": "20/11/2026 14:13",
+        "num_focos": 6,
+        "frp_max_num": 70.5,
+        "frp_max": "70,5",
+        "frp_medio": "31,8",
+        "dias_sem_chuva": "0,3",
+        "risco_fogo": "0,59",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.677935,
+          -20.241265
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_054",
+        "municipio": "SANTA SALETE",
+        "inicio": "10/11/2026 00:49",
+        "fim": "10/11/2026 02:29",
+        "num_focos": 6,
+        "frp_max_num": 12.1,
+        "frp_max": "12,1",
+        "frp_medio": "5,1",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,65",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.719864,
+          -21.537098
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_174",
+        "municipio": "ITÁPOLIS",
+        "inicio": "19/11/2026 20:58",
+        "fim": "19/11/2026 22:20",
+        "num_focos": 5,
+        "frp_max_num": 66.6,
+        "frp_max": "66,6",
+        "frp_medio": "50,9",
+        "dias_sem_chuva": "1,6",
+        "risco_fogo": "0,46",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.040142,
+          -22.079856
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_056",
+        "municipio": "AGUAÍ",
+        "inicio": "10/11/2026 01:31",
+        "fim": "11/11/2026 08:34",
+        "num_focos": 5,
+        "frp_max_num": 10.9,
+        "frp_max": "10,9",
+        "frp_medio": "2,9",
+        "dias_sem_chuva": "2,8",
+        "risco_fogo": "0,09",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.607144,
+          -20.812868
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_024",
+        "municipio": "NEVES PAULISTA",
+        "inicio": "04/11/2026 00:59",
+        "fim": "04/11/2026 01:44",
+        "num_focos": 5,
+        "frp_max_num": 1.6,
+        "frp_max": "1,6",
+        "frp_medio": "1,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,02",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.105265,
+          -22.321677
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_119",
+        "municipio": "CONCHAL",
+        "inicio": "14/11/2026 19:50",
+        "fim": "14/11/2026 21:00",
+        "num_focos": 4,
+        "frp_max_num": 66.6,
+        "frp_max": "66,6",
+        "frp_medio": "37,4",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,04",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.36467,
+          -20.411065
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_135",
+        "municipio": "SÃO JOÃO DAS DUAS PONTES",
+        "inicio": "16/11/2026 20:39",
+        "fim": "17/11/2026 01:55",
+        "num_focos": 4,
+        "frp_max_num": 16.1,
+        "frp_max": "16,1",
+        "frp_medio": "7,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,18",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.16856,
+          -21.10217
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_095",
+        "municipio": "SANTO ANTÔNIO DA ALEGRIA",
+        "inicio": "13/11/2026 14:00",
+        "fim": "14/11/2026 01:12",
+        "num_focos": 4,
+        "frp_max_num": 13.9,
+        "frp_max": "13,9",
+        "frp_medio": "5,4",
+        "dias_sem_chuva": "1,8",
+        "risco_fogo": "0,03",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.58636,
+          -20.440192
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_128",
+        "municipio": "RIBEIRÃO CORRENTE",
+        "inicio": "16/11/2026 01:18",
+        "fim": "16/11/2026 03:29",
+        "num_focos": 4,
+        "frp_max_num": 9.4,
+        "frp_max": "9,4",
+        "frp_medio": "8,7",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,03",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.323205,
+          -22.13516
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_070",
+        "municipio": "LEME",
+        "inicio": "10/11/2026 21:45",
+        "fim": "11/11/2026 20:41",
+        "num_focos": 4,
+        "frp_max_num": 5.8,
+        "frp_max": "5,8",
+        "frp_medio": "3,5",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,06",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.57053,
+          -22.030775
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_138",
+        "municipio": "PIRAJUÍ",
+        "inicio": "17/11/2026 00:59",
+        "fim": "17/11/2026 01:55",
+        "num_focos": 4,
+        "frp_max_num": 4.0,
+        "frp_max": "4,0",
+        "frp_medio": "2,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,24",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.636977,
+          -21.15316
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_091",
+        "municipio": "VISTA ALEGRE DO ALTO",
+        "inicio": "12/11/2026 21:20",
+        "fim": "13/11/2026 01:31",
+        "num_focos": 3,
+        "frp_max_num": 35.1,
+        "frp_max": "35,1",
+        "frp_medio": "12,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,26",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.587702,
+          -22.48252
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_069",
+        "municipio": "BARRA BONITA",
+        "inicio": "10/11/2026 21:39",
+        "fim": "10/11/2026 21:45",
+        "num_focos": 3,
+        "frp_max_num": 30.2,
+        "frp_max": "30,2",
+        "frp_medio": "30,2",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,06",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.798696,
+          -20.31545
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_127",
+        "municipio": "SANTANA DA PONTE PENSA",
+        "inicio": "15/11/2026 21:42",
+        "fim": "17/11/2026 01:55",
+        "num_focos": 3,
+        "frp_max_num": 26.2,
+        "frp_max": "26,2",
+        "frp_medio": "13,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,34",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.020743,
+          -20.934097
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_130",
+        "municipio": "TABAPUÃ",
+        "inicio": "16/11/2026 13:47",
+        "fim": "16/11/2026 13:47",
+        "num_focos": 3,
+        "frp_max_num": 16.8,
+        "frp_max": "16,8",
+        "frp_medio": "13,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,47",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.46787,
+          -20.1899
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_063",
+        "municipio": "VITÓRIA BRASIL",
+        "inicio": "10/11/2026 14:58",
+        "fim": "11/11/2026 13:43",
+        "num_focos": 3,
+        "frp_max_num": 15.4,
+        "frp_max": "15,4",
+        "frp_medio": "13,1",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,55",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.506483,
+          -20.293547
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_196",
+        "municipio": "JALES",
+        "inicio": "24/11/2026 08:49",
+        "fim": "24/11/2026 14:38",
+        "num_focos": 3,
+        "frp_max_num": 13.5,
+        "frp_max": "13,5",
+        "frp_medio": "6,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,02",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.725927,
+          -21.185147
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_111",
+        "municipio": "PAULICÉIA",
+        "inicio": "14/11/2026 13:41",
+        "fim": "14/11/2026 14:26",
+        "num_focos": 3,
+        "frp_max_num": 12.8,
+        "frp_max": "12,8",
+        "frp_medio": "9,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,32",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.60827,
+          -21.161247
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_104",
+        "municipio": "VISTA ALEGRE DO ALTO",
+        "inicio": "14/11/2026 01:12",
+        "fim": "14/11/2026 01:55",
+        "num_focos": 3,
+        "frp_max_num": 10.7,
+        "frp_max": "10,7",
+        "frp_medio": "5,9",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,31",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.651677,
+          -22.92269
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_164",
+        "municipio": "BOTUCATU",
+        "inicio": "19/11/2026 01:21",
+        "fim": "19/11/2026 14:30",
+        "num_focos": 3,
+        "frp_max_num": 8.8,
+        "frp_max": "8,8",
+        "frp_medio": "4,8",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,06",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.512107,
+          -22.994593
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_140",
+        "municipio": "BERNARDINO DE CAMPOS",
+        "inicio": "17/11/2026 00:59",
+        "fim": "17/11/2026 01:57",
+        "num_focos": 3,
+        "frp_max_num": 6.4,
+        "frp_max": "6,4",
+        "frp_medio": "2,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,07",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.46024,
+          -20.09716
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_042",
+        "municipio": "TURMALINA",
+        "inicio": "07/11/2026 13:15",
+        "fim": "07/11/2026 14:13",
+        "num_focos": 3,
+        "frp_max_num": 5.2,
+        "frp_max": "5,2",
+        "frp_medio": "4,8",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,44",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.864,
+          -22.0327
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_103",
+        "municipio": "AREALVA",
+        "inicio": "14/11/2026 01:12",
+        "fim": "14/11/2026 01:55",
+        "num_focos": 3,
+        "frp_max_num": 2.2,
+        "frp_max": "2,2",
+        "frp_medio": "1,6",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.4749,
+          -21.75122
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_193",
+        "municipio": "NOVA EUROPA",
+        "inicio": "24/11/2026 01:25",
+        "fim": "24/11/2026 01:25",
+        "num_focos": 3,
+        "frp_max_num": 1.2,
+        "frp_max": "1,2",
+        "frp_medio": "1,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.956715,
+          -20.30381
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_197",
+        "municipio": "ITUVERAVA",
+        "inicio": "24/11/2026 12:58",
+        "fim": "24/11/2026 12:58",
+        "num_focos": 2,
+        "frp_max_num": 130.1,
+        "frp_max": "130,1",
+        "frp_medio": "103,8",
+        "dias_sem_chuva": "0,5",
+        "risco_fogo": "0,16",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.30459,
+          -22.221255
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_090",
+        "municipio": "LEME",
+        "inicio": "12/11/2026 21:20",
+        "fim": "12/11/2026 21:50",
+        "num_focos": 2,
+        "frp_max_num": 71.1,
+        "frp_max": "71,1",
+        "frp_medio": "54,7",
+        "dias_sem_chuva": "4,0",
+        "risco_fogo": "0,02",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.830885,
+          -21.385005
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_040",
+        "municipio": "PROMISSÃO",
+        "inicio": "07/11/2026 09:14",
+        "fim": "07/11/2026 09:14",
+        "num_focos": 2,
+        "frp_max_num": 54.9,
+        "frp_max": "54,9",
+        "frp_medio": "45,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.46311,
+          -21.995755
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_062",
+        "municipio": "BOA ESPERANÇA DO SUL",
+        "inicio": "10/11/2026 14:00",
+        "fim": "10/11/2026 14:56",
+        "num_focos": 2,
+        "frp_max_num": 53.4,
+        "frp_max": "53,4",
+        "frp_medio": "35,4",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.75581,
+          -23.53197
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_154",
+        "municipio": "CAPELA DO ALTO",
+        "inicio": "17/11/2026 21:20",
+        "fim": "17/11/2026 21:20",
+        "num_focos": 2,
+        "frp_max_num": 37.0,
+        "frp_max": "37,0",
+        "frp_medio": "30,9",
+        "dias_sem_chuva": "4,5",
+        "risco_fogo": "0,13",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.228045,
+          -22.172895
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_077",
+        "municipio": "AVAÍ",
+        "inicio": "11/11/2026 14:38",
+        "fim": "11/11/2026 14:38",
+        "num_focos": 2,
+        "frp_max_num": 29.0,
+        "frp_max": "29,0",
+        "frp_medio": "21,6",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,07",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.151585,
+          -20.705115
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_118",
+        "municipio": "GUAPIAÇU",
+        "inicio": "14/11/2026 16:00",
+        "fim": "14/11/2026 16:00",
+        "num_focos": 2,
+        "frp_max_num": 28.9,
+        "frp_max": "28,9",
+        "frp_medio": "23,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,43",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.830515,
+          -21.487445
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_158",
+        "municipio": "ITÁPOLIS",
+        "inicio": "18/11/2026 14:09",
+        "fim": "18/11/2026 14:09",
+        "num_focos": 2,
+        "frp_max_num": 22.0,
+        "frp_max": "22,0",
+        "frp_medio": "22,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,12",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.982155,
+          -21.320805
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_132",
+        "municipio": "ITAJOBI",
+        "inicio": "16/11/2026 20:39",
+        "fim": "16/11/2026 20:39",
+        "num_focos": 2,
+        "frp_max_num": 20.8,
+        "frp_max": "20,8",
+        "frp_medio": "18,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,20",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.09814,
+          -22.284265
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_076",
+        "municipio": "MOGI GUAÇU",
+        "inicio": "11/11/2026 14:38",
+        "fim": "11/11/2026 14:38",
+        "num_focos": 2,
+        "frp_max_num": 17.3,
+        "frp_max": "17,3",
+        "frp_medio": "13,8",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,14",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.56797,
+          -22.029865
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_088",
+        "municipio": "PIRAJUÍ",
+        "inicio": "12/11/2026 16:21",
+        "fim": "14/11/2026 01:14",
+        "num_focos": 2,
+        "frp_max_num": 15.6,
+        "frp_max": "15,6",
+        "frp_medio": "8,1",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,12",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.09572,
+          -21.702225
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_097",
+        "municipio": "SANTA LÚCIA",
+        "inicio": "13/11/2026 14:00",
+        "fim": "14/11/2026 01:12",
+        "num_focos": 2,
+        "frp_max_num": 12.5,
+        "frp_max": "12,5",
+        "frp_medio": "6,7",
+        "dias_sem_chuva": "0,5",
+        "risco_fogo": "0,30",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.865435,
+          -20.52062
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_200",
+        "municipio": "COSMORAMA",
+        "inicio": "24/11/2026 20:56",
+        "fim": "24/11/2026 20:56",
+        "num_focos": 2,
+        "frp_max_num": 11.8,
+        "frp_max": "11,8",
+        "frp_medio": "10,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,09",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.89242,
+          -21.16747
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_089",
+        "municipio": "JOSÉ BONIFÁCIO",
+        "inicio": "12/11/2026 21:20",
+        "fim": "13/11/2026 01:31",
+        "num_focos": 2,
+        "frp_max_num": 11.7,
+        "frp_max": "11,7",
+        "frp_medio": "6,1",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,21",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.64543,
+          -21.3861
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_051",
+        "municipio": "TAQUARITINGA",
+        "inicio": "09/11/2026 21:02",
+        "fim": "09/11/2026 21:02",
+        "num_focos": 2,
+        "frp_max_num": 11.2,
+        "frp_max": "11,2",
+        "frp_medio": "9,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,14",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.175285,
+          -22.59685
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_152",
+        "municipio": "ARTUR NOGUEIRA",
+        "inicio": "17/11/2026 16:14",
+        "fim": "17/11/2026 16:14",
+        "num_focos": 2,
+        "frp_max_num": 11.0,
+        "frp_max": "11,0",
+        "frp_medio": "10,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.87138,
+          -21.19179
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_201",
+        "municipio": "RIBEIRÃO PRETO",
+        "inicio": "27/11/2026 21:17",
+        "fim": "27/11/2026 21:17",
+        "num_focos": 2,
+        "frp_max_num": 10.9,
+        "frp_max": "10,9",
+        "frp_medio": "9,9",
+        "dias_sem_chuva": "0,5",
+        "risco_fogo": "0,04",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.098715,
+          -22.383785
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_145",
+        "municipio": "CONCHAL",
+        "inicio": "17/11/2026 13:28",
+        "fim": "17/11/2026 14:26",
+        "num_focos": 2,
+        "frp_max_num": 10.4,
+        "frp_max": "10,4",
+        "frp_medio": "9,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,15",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.477505,
+          -21.058555
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_073",
+        "municipio": "BEBEDOURO",
+        "inicio": "11/11/2026 03:37",
+        "fim": "13/11/2026 01:31",
+        "num_focos": 2,
+        "frp_max_num": 9.0,
+        "frp_max": "9,0",
+        "frp_medio": "4,7",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,19",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.80714,
+          -21.94904
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_131",
+        "municipio": "JÚLIO MESQUITA",
+        "inicio": "16/11/2026 14:43",
+        "fim": "16/11/2026 14:43",
+        "num_focos": 2,
+        "frp_max_num": 8.5,
+        "frp_max": "8,5",
+        "frp_medio": "8,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,33",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.66074,
+          -20.15579
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_195",
+        "municipio": "URÂNIA",
+        "inicio": "24/11/2026 08:49",
+        "fim": "24/11/2026 08:49",
+        "num_focos": 2,
+        "frp_max_num": 7.7,
+        "frp_max": "7,7",
+        "frp_medio": "7,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,04",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.625945,
+          -22.918425
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_148",
+        "municipio": "BOTUCATU",
+        "inicio": "17/11/2026 14:26",
+        "fim": "17/11/2026 14:26",
+        "num_focos": 2,
+        "frp_max_num": 6.9,
+        "frp_max": "6,9",
+        "frp_medio": "5,8",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.00892,
+          -24.65518
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_096",
+        "municipio": "RIBEIRA",
+        "inicio": "13/11/2026 14:00",
+        "fim": "13/11/2026 14:43",
+        "num_focos": 2,
+        "frp_max_num": 5.8,
+        "frp_max": "5,8",
+        "frp_medio": "4,9",
+        "dias_sem_chuva": "4,0",
+        "risco_fogo": "0,10",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.47185,
+          -21.749029
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_173",
+        "municipio": "NOVA EUROPA",
+        "inicio": "19/11/2026 20:58",
+        "fim": "19/11/2026 21:38",
+        "num_focos": 2,
+        "frp_max_num": 4.9,
+        "frp_max": "4,9",
+        "frp_medio": "4,9",
+        "dias_sem_chuva": "0,5",
+        "risco_fogo": "0,10",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.513945,
+          -23.66473
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_170",
+        "municipio": "SANTO ANDRÉ",
+        "inicio": "19/11/2026 13:47",
+        "fim": "19/11/2026 13:47",
+        "num_focos": 2,
+        "frp_max_num": 4.3,
+        "frp_max": "4,3",
+        "frp_medio": "3,3",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.0705,
+          -20.750305
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_120",
+        "municipio": "MORRO AGUDO",
+        "inicio": "15/11/2026 01:38",
+        "fim": "15/11/2026 01:38",
+        "num_focos": 2,
+        "frp_max_num": 3.8,
+        "frp_max": "3,8",
+        "frp_medio": "3,2",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,14",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.23482,
+          -21.404815
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_093",
+        "municipio": "NOVO HORIZONTE",
+        "inicio": "13/11/2026 00:34",
+        "fim": "13/11/2026 01:31",
+        "num_focos": 2,
+        "frp_max_num": 3.7,
+        "frp_max": "3,7",
+        "frp_medio": "3,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,32",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.785405,
+          -23.6192
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_019",
+        "municipio": "TABOÃO DA SERRA",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 2,
+        "frp_max_num": 3.3,
+        "frp_max": "3,3",
+        "frp_medio": "2,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.134525,
+          -21.713665
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_025",
+        "municipio": "CASA BRANCA",
+        "inicio": "04/11/2026 00:59",
+        "fim": "04/11/2026 01:44",
+        "num_focos": 2,
+        "frp_max_num": 2.8,
+        "frp_max": "2,8",
+        "frp_medio": "2,5",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,03",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.01919,
+          -22.07774
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_162",
+        "municipio": "AGUAÍ",
+        "inicio": "19/11/2026 00:21",
+        "fim": "19/11/2026 00:21",
+        "num_focos": 2,
+        "frp_max_num": 2.7,
+        "frp_max": "2,7",
+        "frp_medio": "2,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,34",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.164085,
+          -22.35571
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_163",
+        "municipio": "PIRATININGA",
+        "inicio": "19/11/2026 01:21",
+        "fim": "19/11/2026 02:01",
+        "num_focos": 2,
+        "frp_max_num": 2.0,
+        "frp_max": "2,0",
+        "frp_medio": "1,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,07",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.38045,
+          -22.77545
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_072",
+        "municipio": "AGUDOS",
+        "inicio": "11/11/2026 02:10",
+        "fim": "11/11/2026 02:10",
+        "num_focos": 2,
+        "frp_max_num": 1.7,
+        "frp_max": "1,7",
+        "frp_medio": "1,7",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.11572,
+          -20.296995
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_189",
+        "municipio": "ICÉM",
+        "inicio": "21/11/2026 01:23",
+        "fim": "21/11/2026 01:23",
+        "num_focos": 2,
+        "frp_max_num": 1.3,
+        "frp_max": "1,3",
+        "frp_medio": "1,3",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.76108,
+          -21.594285
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_057",
+        "municipio": "ITÁPOLIS",
+        "inicio": "10/11/2026 01:31",
+        "fim": "10/11/2026 01:31",
+        "num_focos": 2,
+        "frp_max_num": 0.9,
+        "frp_max": "0,9",
+        "frp_medio": "0,9",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,13",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.047805,
+          -20.896255
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_129",
+        "municipio": "MORRO AGUDO",
+        "inicio": "16/11/2026 01:18",
+        "fim": "16/11/2026 01:18",
+        "num_focos": 2,
+        "frp_max_num": 0.7,
+        "frp_max": "0,7",
+        "frp_medio": "0,6",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,11",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.742651,
+          -23.5224
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_068",
+        "municipio": "CAPELA DO ALTO",
+        "inicio": "10/11/2026 21:24",
+        "fim": "10/11/2026 21:24",
+        "num_focos": 2,
+        "frp_max_num": null,
+        "frp_max": "Sem medição",
+        "frp_medio": "Sem medição",
+        "dias_sem_chuva": "3,5",
+        "risco_fogo": "0,04",
+        "criticidade": "Sem medição de FRP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.31375,
+          -22.105901
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_082",
+        "municipio": "LEME",
+        "inicio": "11/11/2026 21:03",
+        "fim": "11/11/2026 21:03",
+        "num_focos": 2,
+        "frp_max_num": null,
+        "frp_max": "Sem medição",
+        "frp_medio": "Sem medição",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,20",
+        "criticidade": "Sem medição de FRP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.661949,
+          -22.957149
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_153",
+        "municipio": "BOTUCATU",
+        "inicio": "17/11/2026 20:41",
+        "fim": "17/11/2026 20:41",
+        "num_focos": 2,
+        "frp_max_num": null,
+        "frp_max": "Sem medição",
+        "frp_medio": "Sem medição",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,02",
+        "criticidade": "Sem medição de FRP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.2017,
+          -20.6343
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_160",
+        "municipio": "MORRO AGUDO",
+        "inicio": "18/11/2026 20:50",
+        "fim": "18/11/2026 20:50",
+        "num_focos": 1,
+        "frp_max_num": 73.7,
+        "frp_max": "73,7",
+        "frp_medio": "73,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,30",
+        "criticidade": "Alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.98941,
+          -20.41231
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_199",
+        "municipio": "VOTUPORANGA",
+        "inicio": "24/11/2026 15:45",
+        "fim": "24/11/2026 15:45",
+        "num_focos": 1,
+        "frp_max_num": 37.9,
+        "frp_max": "37,9",
+        "frp_medio": "37,9",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.51278,
+          -20.66152
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_041",
+        "municipio": "BÁLSAMO",
+        "inicio": "07/11/2026 09:14",
+        "fim": "07/11/2026 09:14",
+        "num_focos": 1,
+        "frp_max_num": 33.9,
+        "frp_max": "33,9",
+        "frp_medio": "33,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.70881,
+          -20.59761
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_048",
+        "municipio": "TANABI",
+        "inicio": "09/11/2026 08:53",
+        "fim": "09/11/2026 08:53",
+        "num_focos": 1,
+        "frp_max_num": 32.0,
+        "frp_max": "32,0",
+        "frp_medio": "32,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,07",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.31717,
+          -22.589
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_116",
+        "municipio": "PAULISTÂNIA",
+        "inicio": "14/11/2026 16:00",
+        "fim": "14/11/2026 16:00",
+        "num_focos": 1,
+        "frp_max_num": 29.0,
+        "frp_max": "29,0",
+        "frp_medio": "29,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,09",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.51075,
+          -20.81212
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_192",
+        "municipio": "MIRASSOL",
+        "inicio": "22/11/2026 09:08",
+        "fim": "22/11/2026 09:08",
+        "num_focos": 1,
+        "frp_max_num": 22.2,
+        "frp_max": "22,2",
+        "frp_medio": "22,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.96353,
+          -20.82138
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_047",
+        "municipio": "MACAUBAL",
+        "inicio": "09/11/2026 08:53",
+        "fim": "09/11/2026 08:53",
+        "num_focos": 1,
+        "frp_max_num": 21.8,
+        "frp_max": "21,8",
+        "frp_medio": "21,8",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.2201,
+          -22.79146
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_142",
+        "municipio": "PALMITAL",
+        "inicio": "17/11/2026 09:12",
+        "fim": "17/11/2026 09:12",
+        "num_focos": 1,
+        "frp_max_num": 21.4,
+        "frp_max": "21,4",
+        "frp_medio": "21,4",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.17038,
+          -20.15817
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_008",
+        "municipio": "MIGUELÓPOLIS",
+        "inicio": "01/11/2026 15:57",
+        "fim": "01/11/2026 15:57",
+        "num_focos": 1,
+        "frp_max_num": 19.8,
+        "frp_max": "19,8",
+        "frp_medio": "19,8",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,45",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.33604,
+          -21.30164
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_143",
+        "municipio": "BIRIGUI",
+        "inicio": "17/11/2026 09:12",
+        "fim": "17/11/2026 09:12",
+        "num_focos": 1,
+        "frp_max_num": 19.0,
+        "frp_max": "19,0",
+        "frp_medio": "19,0",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.59858,
+          -22.91846
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_205",
+        "municipio": "BOTUCATU",
+        "inicio": "30/11/2026 16:14",
+        "fim": "30/11/2026 16:14",
+        "num_focos": 1,
+        "frp_max_num": 17.4,
+        "frp_max": "17,4",
+        "frp_medio": "17,4",
+        "dias_sem_chuva": "4,0",
+        "risco_fogo": "0,11",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.23438,
+          -22.32482
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_074",
+        "municipio": "ARARAS",
+        "inicio": "11/11/2026 08:34",
+        "fim": "11/11/2026 08:34",
+        "num_focos": 1,
+        "frp_max_num": 17.2,
+        "frp_max": "17,2",
+        "frp_medio": "17,2",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,13",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.59893,
+          -21.21254
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_028",
+        "municipio": "SERRANA",
+        "inicio": "04/11/2026 08:55",
+        "fim": "04/11/2026 08:55",
+        "num_focos": 1,
+        "frp_max_num": 16.6,
+        "frp_max": "16,6",
+        "frp_medio": "16,6",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.75195,
+          -22.19388
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_027",
+        "municipio": "ESPÍRITO SANTO DO PINHAL",
+        "inicio": "04/11/2026 08:55",
+        "fim": "04/11/2026 08:55",
+        "num_focos": 1,
+        "frp_max_num": 16.2,
+        "frp_max": "16,2",
+        "frp_medio": "16,2",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.54034,
+          -20.27288
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_083",
+        "municipio": "JALES",
+        "inicio": "12/11/2026 09:12",
+        "fim": "12/11/2026 09:12",
+        "num_focos": 1,
+        "frp_max_num": 16.2,
+        "frp_max": "16,2",
+        "frp_medio": "16,2",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.84472,
+          -21.68005
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_003",
+        "municipio": "IBITINGA",
+        "inicio": "01/11/2026 14:26",
+        "fim": "01/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 15.1,
+        "frp_max": "15,1",
+        "frp_medio": "15,1",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,14",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.05101,
+          -23.24422
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_106",
+        "municipio": "CABREÚVA",
+        "inicio": "14/11/2026 08:51",
+        "fim": "14/11/2026 08:51",
+        "num_focos": 1,
+        "frp_max_num": 15.0,
+        "frp_max": "15,0",
+        "frp_medio": "15,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.0301,
+          -22.99669
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_029",
+        "municipio": "VALINHOS",
+        "inicio": "04/11/2026 08:57",
+        "fim": "04/11/2026 08:57",
+        "num_focos": 1,
+        "frp_max_num": 14.9,
+        "frp_max": "14,9",
+        "frp_medio": "14,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.51008,
+          -22.86664
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_058",
+        "municipio": "CAPIVARI",
+        "inicio": "10/11/2026 01:31",
+        "fim": "10/11/2026 01:31",
+        "num_focos": 1,
+        "frp_max_num": 14.8,
+        "frp_max": "14,8",
+        "frp_medio": "14,8",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,16",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.8895,
+          -22.73834
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_031",
+        "municipio": "PEDREIRA",
+        "inicio": "04/11/2026 08:57",
+        "fim": "04/11/2026 08:57",
+        "num_focos": 1,
+        "frp_max_num": 14.0,
+        "frp_max": "14,0",
+        "frp_medio": "14,0",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.61675,
+          -20.24569
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_191",
+        "municipio": "URÂNIA",
+        "inicio": "22/11/2026 09:08",
+        "fim": "22/11/2026 09:08",
+        "num_focos": 1,
+        "frp_max_num": 14.0,
+        "frp_max": "14,0",
+        "frp_medio": "14,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.32191,
+          -21.25739
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_084",
+        "municipio": "BIRIGUI",
+        "inicio": "12/11/2026 09:12",
+        "fim": "12/11/2026 09:12",
+        "num_focos": 1,
+        "frp_max_num": 13.6,
+        "frp_max": "13,6",
+        "frp_medio": "13,6",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.04845,
+          -23.24143
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_032",
+        "municipio": "ITUPEVA",
+        "inicio": "04/11/2026 08:57",
+        "fim": "04/11/2026 08:57",
+        "num_focos": 1,
+        "frp_max_num": 13.3,
+        "frp_max": "13,3",
+        "frp_medio": "13,3",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.19011,
+          -20.87306
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_009",
+        "municipio": "CEDRAL",
+        "inicio": "01/11/2026 15:57",
+        "fim": "01/11/2026 15:57",
+        "num_focos": 1,
+        "frp_max_num": 13.1,
+        "frp_max": "13,1",
+        "frp_medio": "13,1",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,31",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.5402,
+          -20.44334
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_137",
+        "municipio": "PONTALINDA",
+        "inicio": "16/11/2026 20:39",
+        "fim": "16/11/2026 20:39",
+        "num_focos": 1,
+        "frp_max_num": 13.0,
+        "frp_max": "13,0",
+        "frp_medio": "13,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,26",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.32534,
+          -20.83705
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_113",
+        "municipio": "ANDRADINA",
+        "inicio": "14/11/2026 14:26",
+        "fim": "14/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 12.6,
+        "frp_max": "12,6",
+        "frp_medio": "12,6",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,35",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.52677,
+          -23.75616
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_134",
+        "municipio": "BURI",
+        "inicio": "16/11/2026 20:39",
+        "fim": "16/11/2026 20:39",
+        "num_focos": 1,
+        "frp_max_num": 11.3,
+        "frp_max": "11,3",
+        "frp_medio": "11,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,02",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.80804,
+          -20.64984
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_034",
+        "municipio": "ORLÂNDIA",
+        "inicio": "04/11/2026 13:30",
+        "fim": "04/11/2026 13:30",
+        "num_focos": 1,
+        "frp_max_num": 10.9,
+        "frp_max": "10,9",
+        "frp_medio": "10,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.05189,
+          -22.24151
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_190",
+        "municipio": "MOGI GUAÇU",
+        "inicio": "21/11/2026 20:39",
+        "fim": "21/11/2026 20:39",
+        "num_focos": 1,
+        "frp_max_num": 10.6,
+        "frp_max": "10,6",
+        "frp_medio": "10,6",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.127,
+          -22.10802
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_182",
+        "municipio": "MOGI GUAÇU",
+        "inicio": "20/11/2026 14:11",
+        "fim": "20/11/2026 14:11",
+        "num_focos": 1,
+        "frp_max_num": 9.4,
+        "frp_max": "9,4",
+        "frp_medio": "9,4",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,31",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.85599,
+          -21.16124
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_007",
+        "municipio": "PAULICÉIA",
+        "inicio": "01/11/2026 14:26",
+        "fim": "01/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 9.2,
+        "frp_max": "9,2",
+        "frp_medio": "9,2",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,24",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.00367,
+          -21.15383
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_204",
+        "municipio": "SERTÃOZINHO",
+        "inicio": "30/11/2026 14:26",
+        "fim": "30/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 8.8,
+        "frp_max": "8,8",
+        "frp_medio": "8,8",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,02",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.74144,
+          -21.10136
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_184",
+        "municipio": "PIRANGI",
+        "inicio": "20/11/2026 14:11",
+        "fim": "20/11/2026 14:11",
+        "num_focos": 1,
+        "frp_max_num": 8.6,
+        "frp_max": "8,6",
+        "frp_medio": "8,6",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,44",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.37337,
+          -23.20802
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_030",
+        "municipio": "PIRAJU",
+        "inicio": "04/11/2026 08:57",
+        "fim": "04/11/2026 08:57",
+        "num_focos": 1,
+        "frp_max_num": 8.5,
+        "frp_max": "8,5",
+        "frp_medio": "8,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.04791,
+          -20.81299
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_105",
+        "municipio": "OLÍMPIA",
+        "inicio": "14/11/2026 03:52",
+        "fim": "14/11/2026 03:52",
+        "num_focos": 1,
+        "frp_max_num": 8.3,
+        "frp_max": "8,3",
+        "frp_medio": "8,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,41",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.3348,
+          -23.38701
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_167",
+        "municipio": "TEJUPÁ",
+        "inicio": "19/11/2026 13:47",
+        "fim": "19/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 8.2,
+        "frp_max": "8,2",
+        "frp_medio": "8,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,04",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.31231,
+          -22.59613
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_166",
+        "municipio": "PAULISTÂNIA",
+        "inicio": "19/11/2026 08:51",
+        "fim": "19/11/2026 08:51",
+        "num_focos": 1,
+        "frp_max_num": 8.0,
+        "frp_max": "8,0",
+        "frp_medio": "8,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,13",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.6163,
+          -22.2684
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_001",
+        "municipio": "JAÚ",
+        "inicio": "01/11/2026 08:36",
+        "fim": "01/11/2026 08:36",
+        "num_focos": 1,
+        "frp_max_num": 7.9,
+        "frp_max": "7,9",
+        "frp_medio": "7,9",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,06",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.58829,
+          -23.42498
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_172",
+        "municipio": "IPERÓ",
+        "inicio": "19/11/2026 14:30",
+        "fim": "19/11/2026 14:30",
+        "num_focos": 1,
+        "frp_max_num": 7.8,
+        "frp_max": "7,8",
+        "frp_medio": "7,8",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,17",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.3412,
+          -21.31944
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_202",
+        "municipio": "BIRIGUI",
+        "inicio": "28/11/2026 14:19",
+        "fim": "28/11/2026 14:19",
+        "num_focos": 1,
+        "frp_max_num": 7.6,
+        "frp_max": "7,6",
+        "frp_medio": "7,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.67868,
+          -22.21446
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_033",
+        "municipio": "GARÇA",
+        "inicio": "04/11/2026 08:57",
+        "fim": "04/11/2026 08:57",
+        "num_focos": 1,
+        "frp_max_num": 7.3,
+        "frp_max": "7,3",
+        "frp_medio": "7,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.65332,
+          -20.49561
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_018",
+        "municipio": "DIRCE REIS",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 7.2,
+        "frp_max": "7,2",
+        "frp_medio": "7,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.9886,
+          -21.17452
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_112",
+        "municipio": "SERTÃOZINHO",
+        "inicio": "14/11/2026 13:41",
+        "fim": "14/11/2026 13:41",
+        "num_focos": 1,
+        "frp_max_num": 7.0,
+        "frp_max": "7,0",
+        "frp_medio": "7,0",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,47",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.05738,
+          -21.30435
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_194",
+        "municipio": "ITAJOBI",
+        "inicio": "24/11/2026 08:49",
+        "fim": "24/11/2026 08:49",
+        "num_focos": 1,
+        "frp_max_num": 6.9,
+        "frp_max": "6,9",
+        "frp_medio": "6,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.80005,
+          -21.09836
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_146",
+        "municipio": "RIBEIRÃO PRETO",
+        "inicio": "17/11/2026 13:28",
+        "fim": "17/11/2026 13:28",
+        "num_focos": 1,
+        "frp_max_num": 6.7,
+        "frp_max": "6,7",
+        "frp_medio": "6,7",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.30478,
+          -20.62587
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_049",
+        "municipio": "PEREIRA BARRETO",
+        "inicio": "09/11/2026 14:19",
+        "fim": "09/11/2026 14:19",
+        "num_focos": 1,
+        "frp_max_num": 6.6,
+        "frp_max": "6,6",
+        "frp_medio": "6,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,32",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.53872,
+          -19.91729
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_117",
+        "municipio": "PAULO DE FARIA",
+        "inicio": "14/11/2026 16:00",
+        "fim": "14/11/2026 16:00",
+        "num_focos": 1,
+        "frp_max_num": 6.5,
+        "frp_max": "6,5",
+        "frp_medio": "6,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.6879,
+          -22.74519
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_081",
+        "municipio": "AREIAS",
+        "inicio": "11/11/2026 15:45",
+        "fim": "11/11/2026 15:45",
+        "num_focos": 1,
+        "frp_max_num": 6.4,
+        "frp_max": "6,4",
+        "frp_medio": "6,4",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,13",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.27403,
+          -23.44959
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_124",
+        "municipio": "MAIRINQUE",
+        "inicio": "15/11/2026 14:06",
+        "fim": "15/11/2026 14:06",
+        "num_focos": 1,
+        "frp_max_num": 6.3,
+        "frp_max": "6,3",
+        "frp_medio": "6,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.92763,
+          -24.06701
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_187",
+        "municipio": "ITAPEVA",
+        "inicio": "20/11/2026 14:13",
+        "fim": "20/11/2026 14:13",
+        "num_focos": 1,
+        "frp_max_num": 6.2,
+        "frp_max": "6,2",
+        "frp_medio": "6,2",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.25258,
+          -21.82489
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_013",
+        "municipio": "SANTA CRUZ DAS PALMEIRAS",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 6.1,
+        "frp_max": "6,1",
+        "frp_medio": "6,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.802,
+          -23.39398
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_125",
+        "municipio": "CAIEIRAS",
+        "inicio": "15/11/2026 14:06",
+        "fim": "15/11/2026 14:06",
+        "num_focos": 1,
+        "frp_max_num": 6.1,
+        "frp_max": "6,1",
+        "frp_medio": "6,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.33421,
+          -22.79922
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_108",
+        "municipio": "ÁGUAS DE SANTA BÁRBARA",
+        "inicio": "14/11/2026 08:51",
+        "fim": "14/11/2026 08:51",
+        "num_focos": 1,
+        "frp_max_num": 6.0,
+        "frp_max": "6,0",
+        "frp_medio": "6,0",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.3665,
+          -22.59292
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_023",
+        "municipio": "LIMEIRA",
+        "inicio": "03/11/2026 14:32",
+        "fim": "03/11/2026 14:32",
+        "num_focos": 1,
+        "frp_max_num": 5.9,
+        "frp_max": "5,9",
+        "frp_medio": "5,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.52142,
+          -20.78756
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_115",
+        "municipio": "MIRASSOL",
+        "inicio": "14/11/2026 14:26",
+        "fim": "14/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 5.9,
+        "frp_max": "5,9",
+        "frp_medio": "5,9",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,18",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.71616,
+          -23.11422
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_035",
+        "municipio": "CAÇAPAVA",
+        "inicio": "04/11/2026 16:12",
+        "fim": "04/11/2026 16:12",
+        "num_focos": 1,
+        "frp_max_num": 5.7,
+        "frp_max": "5,7",
+        "frp_medio": "5,7",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.59531,
+          -20.96626
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_107",
+        "municipio": "JACI",
+        "inicio": "14/11/2026 08:51",
+        "fim": "14/11/2026 08:51",
+        "num_focos": 1,
+        "frp_max_num": 5.7,
+        "frp_max": "5,7",
+        "frp_medio": "5,7",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,27",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.16645,
+          -20.98951
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_185",
+        "municipio": "UCHOA",
+        "inicio": "20/11/2026 14:11",
+        "fim": "20/11/2026 14:11",
+        "num_focos": 1,
+        "frp_max_num": 5.7,
+        "frp_max": "5,7",
+        "frp_medio": "5,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,58",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.02106,
+          -21.69742
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_012",
+        "municipio": "CASA BRANCA",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 5.5,
+        "frp_max": "5,5",
+        "frp_medio": "5,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.47876,
+          -23.45802
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_122",
+        "municipio": "GUARULHOS",
+        "inicio": "15/11/2026 13:22",
+        "fim": "15/11/2026 13:22",
+        "num_focos": 1,
+        "frp_max_num": 5.5,
+        "frp_max": "5,5",
+        "frp_medio": "5,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.113,
+          -22.33091
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_061",
+        "municipio": "CONCHAL",
+        "inicio": "10/11/2026 14:00",
+        "fim": "10/11/2026 14:00",
+        "num_focos": 1,
+        "frp_max_num": 5.4,
+        "frp_max": "5,4",
+        "frp_medio": "5,4",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,22",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.07025,
+          -21.20023
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_150",
+        "municipio": "BARRINHA",
+        "inicio": "17/11/2026 14:26",
+        "fim": "17/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 5.4,
+        "frp_max": "5,4",
+        "frp_medio": "5,4",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,57",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.57035,
+          -22.74446
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_085",
+        "municipio": "PIRACICABA",
+        "inicio": "12/11/2026 13:22",
+        "fim": "12/11/2026 13:22",
+        "num_focos": 1,
+        "frp_max_num": 5.3,
+        "frp_max": "5,3",
+        "frp_medio": "5,3",
+        "dias_sem_chuva": "4,0",
+        "risco_fogo": "0,24",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.27621,
+          -22.40804
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_147",
+        "municipio": "DOIS CÓRREGOS",
+        "inicio": "17/11/2026 14:26",
+        "fim": "17/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 5.1,
+        "frp_max": "5,1",
+        "frp_medio": "5,1",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,12",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.06651,
+          -22.3197
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_203",
+        "municipio": "BAURU",
+        "inicio": "30/11/2026 13:41",
+        "fim": "30/11/2026 13:41",
+        "num_focos": 1,
+        "frp_max_num": 5.1,
+        "frp_max": "5,1",
+        "frp_medio": "5,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.46236,
+          -24.78683
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_086",
+        "municipio": "BARRA DO TURVO",
+        "inicio": "12/11/2026 13:22",
+        "fim": "12/11/2026 13:22",
+        "num_focos": 1,
+        "frp_max_num": 5.0,
+        "frp_max": "5,0",
+        "frp_medio": "5,0",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,03",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.27452,
+          -23.50248
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_171",
+        "municipio": "TAQUARITUBA",
+        "inicio": "19/11/2026 13:47",
+        "fim": "19/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 5.0,
+        "frp_max": "5,0",
+        "frp_medio": "5,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,06",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.77235,
+          -22.09942
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_183",
+        "municipio": "ANALÂNDIA",
+        "inicio": "20/11/2026 14:11",
+        "fim": "20/11/2026 14:11",
+        "num_focos": 1,
+        "frp_max_num": 5.0,
+        "frp_max": "5,0",
+        "frp_medio": "5,0",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,09",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.28965,
+          -22.17668
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_046",
+        "municipio": "POMPÉIA",
+        "inicio": "09/11/2026 08:53",
+        "fim": "09/11/2026 08:53",
+        "num_focos": 1,
+        "frp_max_num": 4.7,
+        "frp_max": "4,7",
+        "frp_medio": "4,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,04",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.71914,
+          -20.90427
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_198",
+        "municipio": "MONTE AZUL PAULISTA",
+        "inicio": "24/11/2026 14:38",
+        "fim": "24/11/2026 14:38",
+        "num_focos": 1,
+        "frp_max_num": 4.7,
+        "frp_max": "4,7",
+        "frp_medio": "4,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,50",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.11625,
+          -21.99626
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_075",
+        "municipio": "AGUAÍ",
+        "inicio": "11/11/2026 14:38",
+        "fim": "11/11/2026 14:38",
+        "num_focos": 1,
+        "frp_max_num": 4.6,
+        "frp_max": "4,6",
+        "frp_medio": "4,6",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,18",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.3437,
+          -21.24155
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_144",
+        "municipio": "JABOTICABAL",
+        "inicio": "17/11/2026 13:28",
+        "fim": "17/11/2026 13:28",
+        "num_focos": 1,
+        "frp_max_num": 4.5,
+        "frp_max": "4,5",
+        "frp_medio": "4,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.65232,
+          -21.23936
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_100",
+        "municipio": "SÃO JOÃO DO PAU D'ALHO",
+        "inicio": "13/11/2026 14:43",
+        "fim": "13/11/2026 14:43",
+        "num_focos": 1,
+        "frp_max_num": 4.4,
+        "frp_max": "4,4",
+        "frp_medio": "4,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,17",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.2521,
+          -22.80446
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_151",
+        "municipio": "SUMARÉ",
+        "inicio": "17/11/2026 14:26",
+        "fim": "17/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 4.4,
+        "frp_max": "4,4",
+        "frp_medio": "4,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.59492,
+          -23.69033
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_110",
+        "municipio": "DIADEMA",
+        "inicio": "14/11/2026 13:39",
+        "fim": "14/11/2026 13:39",
+        "num_focos": 1,
+        "frp_max_num": 4.3,
+        "frp_max": "4,3",
+        "frp_medio": "4,3",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.43151,
+          -23.43485
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_169",
+        "municipio": "GUARULHOS",
+        "inicio": "19/11/2026 13:47",
+        "fim": "19/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 4.3,
+        "frp_max": "4,3",
+        "frp_medio": "4,3",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.95928,
+          -22.20612
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_087",
+        "municipio": "ESTIVA GERBI",
+        "inicio": "12/11/2026 13:22",
+        "fim": "12/11/2026 13:22",
+        "num_focos": 1,
+        "frp_max_num": 4.2,
+        "frp_max": "4,2",
+        "frp_medio": "4,2",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,53",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.59322,
+          -21.21807
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_002",
+        "municipio": "SERRANA",
+        "inicio": "01/11/2026 14:06",
+        "fim": "01/11/2026 14:06",
+        "num_focos": 1,
+        "frp_max_num": 4.1,
+        "frp_max": "4,1",
+        "frp_medio": "4,1",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.57368,
+          -20.3187
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_079",
+        "municipio": "JERIQUARA",
+        "inicio": "11/11/2026 14:38",
+        "fim": "11/11/2026 14:38",
+        "num_focos": 1,
+        "frp_max_num": 4.0,
+        "frp_max": "4,0",
+        "frp_medio": "4,0",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,29",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.54744,
+          -23.70236
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_109",
+        "municipio": "SÃO BERNARDO DO CAMPO",
+        "inicio": "14/11/2026 13:39",
+        "fim": "14/11/2026 13:39",
+        "num_focos": 1,
+        "frp_max_num": 4.0,
+        "frp_max": "4,0",
+        "frp_medio": "4,0",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.21874,
+          -24.11583
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_080",
+        "municipio": "CAPÃO BONITO",
+        "inicio": "11/11/2026 14:38",
+        "fim": "11/11/2026 14:38",
+        "num_focos": 1,
+        "frp_max_num": 3.9,
+        "frp_max": "3,9",
+        "frp_medio": "3,9",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.44337,
+          -23.71521
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_186",
+        "municipio": "PIEDADE",
+        "inicio": "20/11/2026 14:13",
+        "fim": "20/11/2026 14:13",
+        "num_focos": 1,
+        "frp_max_num": 3.9,
+        "frp_max": "3,9",
+        "frp_medio": "3,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,16",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.95015,
+          -21.04071
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_114",
+        "municipio": "SERTÃOZINHO",
+        "inicio": "14/11/2026 14:26",
+        "fim": "14/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 3.7,
+        "frp_max": "3,7",
+        "frp_medio": "3,7",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,43",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.66275,
+          -22.55527
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_168",
+        "municipio": "AREIAS",
+        "inicio": "19/11/2026 13:47",
+        "fim": "19/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 3.7,
+        "frp_max": "3,7",
+        "frp_medio": "3,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,03",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.90278,
+          -23.20076
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_179",
+        "municipio": "CESÁRIO LANGE",
+        "inicio": "20/11/2026 13:28",
+        "fim": "20/11/2026 13:28",
+        "num_focos": 1,
+        "frp_max_num": 3.7,
+        "frp_max": "3,7",
+        "frp_medio": "3,7",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,35",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.24857,
+          -20.50437
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_020",
+        "municipio": "FRANCA",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 3.6,
+        "frp_max": "3,6",
+        "frp_medio": "3,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,12",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.31966,
+          -22.77296
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_021",
+        "municipio": "NOVA ODESSA",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 3.6,
+        "frp_max": "3,6",
+        "frp_medio": "3,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.44286,
+          -23.71437
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_126",
+        "municipio": "PIEDADE",
+        "inicio": "15/11/2026 14:06",
+        "fim": "15/11/2026 14:06",
+        "num_focos": 1,
+        "frp_max_num": 3.6,
+        "frp_max": "3,6",
+        "frp_medio": "3,6",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,24",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.35219,
+          -23.39673
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_014",
+        "municipio": "ARUJÁ",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 3.4,
+        "frp_max": "3,4",
+        "frp_medio": "3,4",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.24152,
+          -23.60484
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_149",
+        "municipio": "MAIRINQUE",
+        "inicio": "17/11/2026 14:26",
+        "fim": "17/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 3.2,
+        "frp_max": "3,2",
+        "frp_medio": "3,2",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,17",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.99509,
+          -22.62374
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_050",
+        "municipio": "SANTO ANTÔNIO DE POSSE",
+        "inicio": "09/11/2026 16:04",
+        "fim": "09/11/2026 16:04",
+        "num_focos": 1,
+        "frp_max_num": 3.1,
+        "frp_max": "3,1",
+        "frp_medio": "3,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.18996,
+          -22.82071
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_098",
+        "municipio": "SUMARÉ",
+        "inicio": "13/11/2026 14:00",
+        "fim": "13/11/2026 14:00",
+        "num_focos": 1,
+        "frp_max_num": 3.1,
+        "frp_max": "3,1",
+        "frp_medio": "3,1",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.87253,
+          -22.51078
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_016",
+        "municipio": "LAVRINHAS",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 3.0,
+        "frp_max": "3,0",
+        "frp_medio": "3,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,07",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.00232,
+          -23.05994
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_017",
+        "municipio": "VINHEDO",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 3.0,
+        "frp_max": "3,0",
+        "frp_medio": "3,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.67914,
+          -21.26736
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_099",
+        "municipio": "SÃO JOÃO DO PAU D'ALHO",
+        "inicio": "13/11/2026 14:43",
+        "fim": "13/11/2026 14:43",
+        "num_focos": 1,
+        "frp_max_num": 3.0,
+        "frp_max": "3,0",
+        "frp_medio": "3,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,16",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.30276,
+          -21.01289
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_101",
+        "municipio": "MURUTINGA DO SUL",
+        "inicio": "13/11/2026 14:43",
+        "fim": "13/11/2026 14:43",
+        "num_focos": 1,
+        "frp_max_num": 3.0,
+        "frp_max": "3,0",
+        "frp_medio": "3,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,23",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.65405,
+          -22.71676
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_022",
+        "municipio": "SÃO MANUEL",
+        "inicio": "03/11/2026 14:32",
+        "fim": "03/11/2026 14:32",
+        "num_focos": 1,
+        "frp_max_num": 2.9,
+        "frp_max": "2,9",
+        "frp_medio": "2,9",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.81165,
+          -20.91509
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_005",
+        "municipio": "CAJOBI",
+        "inicio": "01/11/2026 14:26",
+        "fim": "01/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 2.8,
+        "frp_max": "2,8",
+        "frp_medio": "2,8",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,72",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.84698,
+          -20.30864
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_157",
+        "municipio": "ITUVERAVA",
+        "inicio": "18/11/2026 13:09",
+        "fim": "18/11/2026 13:09",
+        "num_focos": 1,
+        "frp_max_num": 2.8,
+        "frp_max": "2,8",
+        "frp_medio": "2,8",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.11067,
+          -23.25632
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_011",
+        "municipio": "CABREÚVA",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 2.7,
+        "frp_max": "2,7",
+        "frp_medio": "2,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.28378,
+          -22.73542
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_078",
+        "municipio": "AMERICANA",
+        "inicio": "11/11/2026 14:38",
+        "fim": "11/11/2026 14:38",
+        "num_focos": 1,
+        "frp_max_num": 2.7,
+        "frp_max": "2,7",
+        "frp_medio": "2,7",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.34413,
+          -23.00925
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_123",
+        "municipio": "MONTE MOR",
+        "inicio": "15/11/2026 14:06",
+        "fim": "15/11/2026 14:06",
+        "num_focos": 1,
+        "frp_max_num": 2.7,
+        "frp_max": "2,7",
+        "frp_medio": "2,7",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,21",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.55209,
+          -21.77079
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_004",
+        "municipio": "SANTA RITA DO PASSA QUATRO",
+        "inicio": "01/11/2026 14:26",
+        "fim": "01/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 2.4,
+        "frp_max": "2,4",
+        "frp_medio": "2,4",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,07",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.6318,
+          -22.67236
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_015",
+        "municipio": "PIRACICABA",
+        "inicio": "03/11/2026 13:47",
+        "fim": "03/11/2026 13:47",
+        "num_focos": 1,
+        "frp_max_num": 2.4,
+        "frp_max": "2,4",
+        "frp_medio": "2,4",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.72585,
+          -21.18911
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_044",
+        "municipio": "PAULICÉIA",
+        "inicio": "07/11/2026 14:13",
+        "fim": "07/11/2026 14:13",
+        "num_focos": 1,
+        "frp_max_num": 2.4,
+        "frp_max": "2,4",
+        "frp_medio": "2,4",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.39751,
+          -20.90317
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_121",
+        "municipio": "SÃO JOSÉ DO RIO PRETO",
+        "inicio": "15/11/2026 01:38",
+        "fim": "15/11/2026 01:38",
+        "num_focos": 1,
+        "frp_max_num": 2.4,
+        "frp_max": "2,4",
+        "frp_medio": "2,4",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,05",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.04094,
+          -20.20559
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_006",
+        "municipio": "PEDRANÓPOLIS",
+        "inicio": "01/11/2026 14:26",
+        "fim": "01/11/2026 14:26",
+        "num_focos": 1,
+        "frp_max_num": 2.3,
+        "frp_max": "2,3",
+        "frp_medio": "2,3",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "1,00",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.2723,
+          -22.8138
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_043",
+        "municipio": "PALMITAL",
+        "inicio": "07/11/2026 14:11",
+        "fim": "07/11/2026 14:11",
+        "num_focos": 1,
+        "frp_max_num": 2.3,
+        "frp_max": "2,3",
+        "frp_medio": "2,3",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.13473,
+          -22.95355
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_060",
+        "municipio": "CERQUEIRA CÉSAR",
+        "inicio": "10/11/2026 14:00",
+        "fim": "10/11/2026 14:00",
+        "num_focos": 1,
+        "frp_max_num": 2.3,
+        "frp_max": "2,3",
+        "frp_medio": "2,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.45993,
+          -20.93021
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_159",
+        "municipio": "BEBEDOURO",
+        "inicio": "18/11/2026 14:09",
+        "fim": "18/11/2026 14:09",
+        "num_focos": 1,
+        "frp_max_num": 2.3,
+        "frp_max": "2,3",
+        "frp_medio": "2,3",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.10493,
+          -21.72263
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_181",
+        "municipio": "GETULINA",
+        "inicio": "20/11/2026 13:30",
+        "fim": "20/11/2026 13:30",
+        "num_focos": 1,
+        "frp_max_num": 2.3,
+        "frp_max": "2,3",
+        "frp_medio": "2,3",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,90",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.63618,
+          -21.15441
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_141",
+        "municipio": "VISTA ALEGRE DO ALTO",
+        "inicio": "17/11/2026 00:59",
+        "fim": "17/11/2026 00:59",
+        "num_focos": 1,
+        "frp_max_num": 2.1,
+        "frp_max": "2,1",
+        "frp_medio": "2,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,21",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.44078,
+          -23.42613
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_177",
+        "municipio": "SOROCABA",
+        "inicio": "20/11/2026 00:59",
+        "fim": "20/11/2026 00:59",
+        "num_focos": 1,
+        "frp_max_num": 2.1,
+        "frp_max": "2,1",
+        "frp_medio": "2,1",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.07269,
+          -22.40962
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_155",
+        "municipio": "MOGI MIRIM",
+        "inicio": "18/11/2026 01:38",
+        "fim": "18/11/2026 01:38",
+        "num_focos": 1,
+        "frp_max_num": 2.0,
+        "frp_max": "2,0",
+        "frp_medio": "2,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,09",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.81254,
+          -21.43171
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_094",
+        "municipio": "ITÁPOLIS",
+        "inicio": "13/11/2026 01:31",
+        "fim": "13/11/2026 01:31",
+        "num_focos": 1,
+        "frp_max_num": 1.8,
+        "frp_max": "1,8",
+        "frp_medio": "1,8",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,41",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.04029,
+          -20.30021
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_165",
+        "municipio": "RUBINÉIA",
+        "inicio": "19/11/2026 02:01",
+        "fim": "19/11/2026 02:01",
+        "num_focos": 1,
+        "frp_max_num": 1.8,
+        "frp_max": "1,8",
+        "frp_medio": "1,8",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,77",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.07108,
+          -20.40897
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_045",
+        "municipio": "VALENTIM GENTIL",
+        "inicio": "07/11/2026 14:13",
+        "fim": "07/11/2026 14:13",
+        "num_focos": 1,
+        "frp_max_num": 1.5,
+        "frp_max": "1,5",
+        "frp_medio": "1,5",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,24",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.02022,
+          -21.94679
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_176",
+        "municipio": "CASA BRANCA",
+        "inicio": "20/11/2026 00:59",
+        "fim": "20/11/2026 00:59",
+        "num_focos": 1,
+        "frp_max_num": 1.1,
+        "frp_max": "1,1",
+        "frp_medio": "1,1",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "0,34",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.68122,
+          -20.87584
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_178",
+        "municipio": "BATATAIS",
+        "inicio": "20/11/2026 00:59",
+        "fim": "20/11/2026 00:59",
+        "num_focos": 1,
+        "frp_max_num": 1.0,
+        "frp_max": "1,0",
+        "frp_medio": "1,0",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,25",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.54839,
+          -20.44972
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_026",
+        "municipio": "RIBEIRÃO CORRENTE",
+        "inicio": "04/11/2026 00:59",
+        "fim": "04/11/2026 00:59",
+        "num_focos": 1,
+        "frp_max_num": 0.8,
+        "frp_max": "0,8",
+        "frp_medio": "0,8",
+        "dias_sem_chuva": "1,0",
+        "risco_fogo": "0,29",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.75447,
+          -22.02356
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_071",
+        "municipio": "SÃO CARLOS",
+        "inicio": "11/11/2026 01:12",
+        "fim": "11/11/2026 01:12",
+        "num_focos": 1,
+        "frp_max_num": 0.8,
+        "frp_max": "0,8",
+        "frp_medio": "0,8",
+        "dias_sem_chuva": "3,0",
+        "risco_fogo": "0,14",
+        "criticidade": "Moderada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.93057,
+          -22.11471
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_037",
+        "municipio": "AGUAÍ",
+        "inicio": "06/11/2026 01:06",
+        "fim": "06/11/2026 01:06",
+        "num_focos": 1,
+        "frp_max_num": 0.7,
+        "frp_max": "0,7",
+        "frp_medio": "0,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,06",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.53611,
+          -23.61359
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_059",
+        "municipio": "SANTO ANDRÉ",
+        "inicio": "10/11/2026 01:31",
+        "fim": "10/11/2026 01:31",
+        "num_focos": 1,
+        "frp_max_num": 0.7,
+        "frp_max": "0,7",
+        "frp_medio": "0,7",
+        "dias_sem_chuva": "2,0",
+        "risco_fogo": "Sem medição",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.89796,
+          -23.95809
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_139",
+        "municipio": "ITAPEVA",
+        "inicio": "17/11/2026 00:59",
+        "fim": "17/11/2026 00:59",
+        "num_focos": 1,
+        "frp_max_num": 0.7,
+        "frp_max": "0,7",
+        "frp_medio": "0,7",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,01",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.29131,
+          -21.33603
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_039",
+        "municipio": "COROADOS",
+        "inicio": "07/11/2026 01:44",
+        "fim": "07/11/2026 01:44",
+        "num_focos": 1,
+        "frp_max_num": 0.6,
+        "frp_max": "0,6",
+        "frp_medio": "0,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.68359,
+          -22.47124
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_156",
+        "municipio": "IPEÚNA",
+        "inicio": "18/11/2026 01:38",
+        "fim": "18/11/2026 01:38",
+        "num_focos": 1,
+        "frp_max_num": 0.6,
+        "frp_max": "0,6",
+        "frp_medio": "0,6",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,00",
+        "criticidade": "Baixa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.827801,
+          -20.805401
+        ]
+      },
+      "properties": {
+        "evento_id": "EVT_SP_036",
+        "municipio": "POLONI",
+        "inicio": "05/11/2026 21:27",
+        "fim": "05/11/2026 21:27",
+        "num_focos": 1,
+        "frp_max_num": null,
+        "frp_max": "Sem medição",
+        "frp_medio": "Sem medição",
+        "dias_sem_chuva": "0,0",
+        "risco_fogo": "0,06",
+        "criticidade": "Sem medição de FRP"
+      }
+    }
+  ]
+}

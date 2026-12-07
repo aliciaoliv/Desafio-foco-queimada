@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitoramento de Eventos de Fogo — São Paulo (Nov/2026)</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin="" 
+    />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #2b211b;
+      background-color: #f6f1ec;
+    }
+
+    header {
+      background-color: #3a2a20;
+      color: #f6f1ec;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    header h1 {
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    header span {
+      font-size: 0.85rem;
+      color: #efe6d8;
+    }
+
+    /* 3. Div do mapa com altura definida */
+    #map {
+      width: 100%;
+      height: calc(100vh - 52px);
+    }
+
+    /* Estilo do Popup (Card) */
+    .popup-card {
+      font-size: 0.88rem;
+      line-height: 1.45;
+      min-width: 240px;
+    }
+
+    .popup-header {
+      border-bottom: 1px solid #e0d6cc;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+
+    .popup-municipio {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #2b211b;
+    }
+
+    .badge-crit {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .destaque-focos {
+      background-color: #f6f1ec;
+      border-left: 4px solid #cc5200;
+      padding: 6px 8px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .popup-card p {
+      margin-bottom: 5px;
+    }
+
+    /* 6. Legenda fixa */
+    .legend {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 12px 14px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+      font-size: 0.8rem;
+      line-height: 1.4;
+      max-width: 310px;
+      color: #2b211b;
+    }
+
+    .legend h4 {
+      margin-bottom: 6px;
+      font-size: 0.88rem;
+      color: #3a2a20;
+      border-bottom: 1px solid #e0d6cc;
+      padding-bottom: 4px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .legend-color {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 2px;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+    }
+
+    .legend-size {
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px dashed #d6ccc2;
+      font-size: 0.76rem;
+      color: #4a3f38;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ocorrências Consolidadas de Fogo — Estado de São Paulo</h1>
+    <span>Dados INPE BDQueimadas • Novembro/2026 (206 eventos)</span>
+  </header>
+
+  <div id="map"></div>
+
+  <!-- 1. Leaflet JS (CDN oficial v1.9.4) -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <script>
+    // Inicializa o mapa centrado em SP
+    const map = L.map("map").setView([-22.25, -48.6], 7);
+
+    // 2. Mapa de fundo OpenStreetMap com atribuição obrigatória
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> | Dados: INPE'
+    }).addTo(map);
+
+    // Cores por criticidade
+    function obterCor(criticidade) {
+      switch (criticidade) {
+        case "Alta":
+          return "#d92b2b"; // Vermelho
+        case "Moderada":
+          return "#f27d16"; // Laranja
+        case "Baixa":
+          return "#eab308"; // Amarelo
+        default:
+          return "#7a7a7a"; // Cinza ("Sem medição de FRP")
+      }
+    }
+
+    function calcularRaio(frpMaxNum) {
+      if (frpMaxNum === null || frpMaxNum === undefined) {
+        return 6;
+      }
+      const minFrp = 0.6;
+      const maxFrp = 134.9;
+      const minRaio = 6;
+      const maxRaio = 22;
+
+      const proporcao = Math.max(0, Math.min(1, (frpMaxNum - minFrp) / (maxFrp - minFrp)));
+      return minRaio + proporcao * (maxRaio - minRaio);
+    }
+
+    function textoComUnidade(valor, sufixo) {
+      return valor === "Sem medição" ? "Sem medição" : `${valor} ${sufixo}`;
+    }
+
+    // 4. Carregar o GeoJSON (caminho relativo para funcionar no GitHub Pages)
+    fetch("./dados/eventos_sp_202611.geojson")
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("Não foi possível carregar o arquivo GeoJSON.");
+        }
+        return response.json();
+      })
+      .then((dadosGeoJson) => {
+        const camadaEventos = L.geoJSON(dadosGeoJson, {
+          pointToLayer: function (feature, latlng) {
+            const props = feature.properties;
+            const cor = obterCor(props.criticidade);
+
+            return L.circleMarker(latlng, {
+              radius: calcularRaio(props.frp_max_num),
+              fillColor: cor,
+              color: "#2b211b",
+              weight: 1,
+              opacity: 0.9,
+              fillOpacity: 0.78
+            });
+          },
+          onEachFeature: function (feature, layer) {
+            const p = feature.properties;
+            const corBadge = obterCor(p.criticidade);
+            const textoFocos = p.num_focos === 1
+              ? "1 foco detectado (ocorrência isolada)"
+              : `${p.num_focos} focos agrupados (raio de 2 km / 48h)`;
+
+            // 5. Card (Popup)
+            const htmlPopup = `
+              <div class="popup-card">
+                <div class="popup-header">
+                  <div class="popup-municipio">${p.municipio} (${p.evento_id})</div>
+                  <span class="badge-crit" style="background-color: ${corBadge};">
+                    Criticidade: ${p.criticidade}
+                  </span>
+                </div>
+
+                <div class="destaque-focos">
+                  🔥 ${textoFocos}
+                </div>
+
+                <p><strong>Período (horário de Brasília):</strong><br>
+                Início: ${p.inicio}<br>
+                Fim: ${p.fim}</p>
+
+                <p><strong>Intensidade do fogo (FRP):</strong><br>
+                Máxima: ${textoComUnidade(p.frp_max, "MW")}<br>
+                Média: ${textoComUnidade(p.frp_medio, "MW")}</p>
+
+                <p><strong>Condições ambientais:</strong><br>
+                Dias sem chuva (média): ${textoComUnidade(p.dias_sem_chuva, "dias")}<br>
+                Risco de fogo: ${p.risco_fogo === "Sem medição" ? "Sem medição" : p.risco_fogo + " (escala de 0 a 1)"}</p>
+              </div>
+            `;
+
+            layer.bindPopup(htmlPopup);
+          }
+        }).addTo(map);
+
+        // 7. Ajustar enquadramento aos eventos de SP
+        if (camadaEventos.getBounds().isValid()) {
+          map.fitBounds(camadaEventos.getBounds(), { padding: [25, 25] });
+        }
+      })
+      .catch((erro) => {
+        console.error(erro);
+        alert("Erro ao carregar os eventos no mapa. Verifique se está rodando via servidor HTTP.");
+      });
+
+    const legenda = L.control({ position: "bottomright" });
+
+    legenda.onAdd = function () {
+      const div = L.DomUtil.create("div", "legend");
+      div.innerHTML = `
+        <h4>Criticidade do Evento de Fogo</h4>
+
+        <div class="legend-item">
+          <span class="legend-color" style="background: #d92b2b;"></span>
+          <div><strong>Alta:</strong> Pontuação &ge; 4 (de 6) ou FRP máximo &ge; 66,6 MW (extremo).</div>
+        </div>
+
+        <div class="legend-item">
+          <span class="legend-color" style="background: #f27d16;"></span>
+          <div><strong>Moderada:</strong> Pontuação 2 ou 3 (FRP &ge; 11,45 MW, risco &ge; 0,12 ou &ge; 2 dias sem chuva).</div>
+        </div>
+
+        <div class="legend-item">
+          <span class="legend-color" style="background: #eab308;"></span>
+          <div><strong>Baixa:</strong> Pontuação 0 ou 1 (FRP &lt; 11,45 MW, risco &lt; 0,12 e até 1 dia sem chuva).</div>
+        </div>
+
+        <div class="legend-item">
+          <span class="legend-color" style="background: #7a7a7a;"></span>
+          <div><strong>Sem medição de FRP:</strong> Satélite não registrou potência radiativa do foco.</div>
+        </div>
+
+        <div class="legend-size">
+          <strong>Tamanho do círculo:</strong> proporcional ao FRP máximo do evento (escala de 6 a 22 px, entre 0,6 MW e 134,9 MW).
+        </div>
+      `;
+      return div;
+    };
+
+    legenda.addTo(map);
+  </script>
+</body>
+</html>
